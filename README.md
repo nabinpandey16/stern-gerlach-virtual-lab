@@ -69,4 +69,4 @@ Record each run before exporting. CSV columns contain run ID, settings including
 
 ## Acknowledgement
 
-Developed by Nabin Pandey as an AI-assisted educational project using OpenAI ChatGPT, Nabin's Physics Tutor and Nabin's Scientific Analysis workflows. I acknowledge the university and open textbook references above for physics and teaching inspiration. All software, diagrams and simulated data here are original; the project is not affiliated with these institutions. No experimental observations are claimed.
+I developed this educational project with ChatGPT assistance as part of my virtual physics laboratory collection. I acknowledge the university and open textbook references above for physics and teaching inspiration. All software, diagrams and simulated data here are original; the project is not affiliated with these institutions. No experimental observations are claimed.
